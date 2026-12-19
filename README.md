@@ -46,3 +46,4 @@
 - [ ] Add Husky + lint-staged for markdownlint + prettier
 - [ ] Move this repo to ХПФК org
 - [ ] Add common template for static generation of several disciplines
+Зміни для гілки testVasylievaD

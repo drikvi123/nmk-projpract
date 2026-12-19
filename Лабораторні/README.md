@@ -24,3 +24,4 @@
 18. [Робота з версіями в TortoiseSVN](lab-18.md)
 19. [Робота з репозиторієм в IDE Netbeans](lab-19.md)
 20. [Робота з репозиторієм в IDE Visual Studio Code](lab-20.md)
+Виконано зміни у гілці testVasylievaD
